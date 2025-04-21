@@ -10,7 +10,7 @@ Links for existing projects
 * https://github.com/linyiLYi/snake-ai
 
 ### 4/21/2025- Team Meeting
-Topics Discussed
-* Who will do what
-* 
+What we discussed
+* What we will be using in terms of the algorithm
+* Final Presentation
 
