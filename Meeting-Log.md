@@ -14,3 +14,9 @@ What we discussed
 * What we will be using in terms of the algorithm
 * Final Presentation
 
+### 4/22/2025- Final meeting with Srivastava
+Discussed what we need for Demo day
+* Introduce team
+* What project is
+* What AI we used 
+* Show off project
