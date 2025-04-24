@@ -20,3 +20,8 @@ Discussed what we need for Demo day
 * What project is
 * What AI we used 
 * Show off project
+
+### 4/24/2025- Team Meeting
+What we discussed
+* Who does what
+* Demo Day
